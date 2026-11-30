@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:f50bda3fb8004531dbaf802e042ee6575c40cec7a979962b81ec38c7de9f78de308e704faa3afa45d17fde1126c1f057a062b64f687c073478c70f0241e155e5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:e568656e9ddb689fa6f16bd86dcf297344fa8bc59841ad9218e601d4c3990efa3bbcf2fdc64060969be2cc9d243914fda17f67dbceaef8b3627bb2358161621a"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:8b5b15ec0aea0ee00ad31bb9a265adc050f649fa635e0327a1c5a0b08e51873e4077c897904e97b0597f0d967a03c2bf693ff475a93374aaf3a8a837b5accfba"/>
+    </TargetEndpoints>
+</Manifest>
